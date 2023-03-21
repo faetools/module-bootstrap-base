@@ -3,6 +3,8 @@
     "tags": [
       "a",
       "article",
+      "button",
+      "div",
       "h1",
       "head",
       "header",
@@ -10,9 +12,17 @@
       "link",
       "meta",
       "p",
+      "script",
+      "strong",
       "title"
     ],
     "classes": [
+      "alert",
+      "alert-dismissible",
+      "alert-success",
+      "btn-close",
+      "fade",
+      "show",
       "title"
     ],
     "ids": null
