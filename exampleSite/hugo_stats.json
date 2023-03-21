@@ -7,9 +7,9 @@
       "head",
       "header",
       "html",
+      "link",
       "meta",
       "p",
-      "script",
       "title"
     ],
     "classes": [
