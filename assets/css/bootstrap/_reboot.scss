@@ -35,9 +35,9 @@
 @if $enable-smooth-scroll {
 	@media (prefers-reduced-motion: no-preference) {
 
-		// no scroll-behavior for form submissions
+		// no scroll-behavior for pages with long forms
 		// because the required field popup won't show with smooth scrolling
-		html:not(:has(form)) {
+		html:not(:has(form>*:nth-child(7))) {
 			scroll-behavior: smooth;
 		}
 	}
