@@ -29,14 +29,19 @@
   @if $font-size-root != null {
     @include font-size(var(--#{$prefix}root-font-size));
   }
-
-  @if $enable-smooth-scroll {
-    @media (prefers-reduced-motion: no-preference) {
-      scroll-behavior: smooth;
-    }
-  }
 }
 
+// MR: improved smooth scroll to prevent forms from not showing required fields
+@if $enable-smooth-scroll {
+	@media (prefers-reduced-motion: no-preference) {
+
+		// no scroll-behavior for form submissions
+		// because the required field popup won't show with smooth scrolling
+		html:not(:has(form)) {
+			scroll-behavior: smooth;
+		}
+	}
+}
 
 // Body
 //
