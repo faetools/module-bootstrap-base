@@ -17,11 +17,9 @@
     ],
     "classes": [
       "alert",
-      "alert-dismissible",
-      "alert-success",
       "btn-close",
-      "fade",
-      "show",
+      "ms-auto",
+      "theme-success",
       "title"
     ],
     "ids": null
