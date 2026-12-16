@@ -10,8 +10,12 @@ Load Bootstrap with `@use`, and configure it in the same rule:
 
 ```scss
 @use "bootstrap/bootstrap" with (
-  $enable-smooth-scroll: true
+  $enable-gradients: false
 );
 ```
 
 The example site in `exampleSite` loads all of it.
+
+## Smooth scrolling
+
+Bootstrap 6 leaves smooth scrolling off. `assets/css/smooth-scroll.scss` turns it on, except on pages whose forms have 7 or more fields: the popup of a required field does not show with smooth scrolling. module-css-bundler adds it to every site that imports this module.
