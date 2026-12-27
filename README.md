@@ -3,13 +3,25 @@
 
 ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
 
+<h3 align="center">Bootstrap's Sass sources, for a Hugo site to configure</h3>
+
 Mounts the Sass sources of [Bootstrap](https://github.com/twbs/bootstrap/) at `assets/css/bootstrap`, bundled by [module-css-bundler](https://github.com/faetools/module-css-bundler).
 
 Bootstrap is a Hugo module of its own, pinned in `go.mod` and vendored in `_vendor`, so a dependency update moves it to the next release.
 
+This module loads none of Bootstrap by itself, so that a site can configure it first. [module-bootstrap](https://github.com/faetools/module-bootstrap) loads all of it, with its defaults. Neither has Bootstrap's JavaScript.
+
 ## Usage
 
-Load Bootstrap with `@use`, and configure it in the same rule:
+Import the module in the site's configuration:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-bootstrap-base
+```
+
+Load Bootstrap with `@use` in a stylesheet of the site, such as `assets/css/bootstrap.scss`, and configure it in the same rule:
 
 ```scss
 @use "bootstrap/bootstrap" with (
@@ -18,6 +30,8 @@ Load Bootstrap with `@use`, and configure it in the same rule:
 ```
 
 The example site in `exampleSite` loads all of it.
+
+Bootstrap 6 is still an alpha release for now. It renames classes of Bootstrap 5: `alert theme-success` was `alert alert-success`.
 
 ## Smooth scrolling
 
