@@ -1,4 +1,4 @@
-module github.com/faetools/module-bootstrap/exampleSite
+module github.com/faetools/module-bootstrap-base/exampleSite
 
 go 1.23.2
 
