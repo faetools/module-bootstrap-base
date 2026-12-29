@@ -1,7 +1,7 @@
 {
 	"description": "Hugo module that provides Bootstrap's Sass sources, for a site to configure and load.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261229175636-f76dfc8bb70b",
+	"devtoolVersion": "v0.0.0-20261229190914-d86fc817d2cb",
 	"kind": "hugo",
 	"reviewed": "2026-12-27T12:10:41Z",
 	"private": true,
